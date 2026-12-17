@@ -1,6 +1,6 @@
 Podcast 03 - AI Errors, Privacy & Responsibility
 Date: 2026-12-17
-Host (female): prof_6b101c97dc92 (female-neutral-v1)
+Host (female): prof_8bd6d0af64f6 (female-soft-v1)
 Expert (saber): prof_69504b0cbbab (saber-voice)
-Segments: 17 + intro music
-Output: C:\Users\saber\Downloads\podcast-03.mp3 (64kbps)
+Segments: 17 (9 host + 8 expert) + intro music
+Output: C:\Users\saber\Downloads\podcast-03.mp3 (64kbps, 4:07)
