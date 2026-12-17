@@ -1,10 +1,10 @@
-Podcast 03 v3 - AI Errors, Privacy & Responsibility (3-role format)
+Podcast 03 v4 - AI Errors, Privacy & Responsibility (swapped female roles)
 Date: 2026-12-17
 
 ROLES:
-- Radio DJ (seg 1): tiny-ava engine, voice=Parisa
-- Show Host (segs 2,4,6,8,10,12,14,16,17): prof_8bd6d0af64f6 (female-soft-v1)
+- Radio DJ (seg 1): prof_8bd6d0af64f6 (female-soft-v1) [SWAPPED]
+- Show Host (segs 2,4,6,8,10,12,14,16,17): tiny-ava/Parisa [SWAPPED]
 - Expert / Agha Tabatabaei (segs 3,5,7,9,11,13,15): prof_69504b0cbbab (saber-voice)
 
 Segments: 17 (1 radio + 9 host + 7 expert) + 3s intro music
-Output: C:\Users\saber\Downloads\podcast-03.mp3 (64kbps, 3:58)
+Output: C:\Users\saber\Downloads\podcast-03.mp3 (64kbps, 3:47)
