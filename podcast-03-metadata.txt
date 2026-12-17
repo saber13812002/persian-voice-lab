@@ -1,0 +1,8 @@
+Podcast 03 - خطاهای هوش مصنوعی، حریم خصوصی و مسئولیت
+Date: 2026-12-17
+Profile: prof_69504b0cbbab (saber-voice, ParSiGo)
+Segments: 17 + intro music (3s, fade-in 0.2s, fade-out 0.8s)
+Total duration: 3:41.66
+Silence gaps: 1000ms between segments, 500ms after intro
+Final fade: 250ms
+Output: C:\Users\saber\Downloads\podcast-03.mp3 (64kbps, 24kHz mono, 1.77MB)
