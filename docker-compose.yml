@@ -1,0 +1,16 @@
+services:
+  persian-voice-lab:
+    build: .
+    container_name: persian-voice-lab
+    ports:
+      - "7810:7810"
+    volumes:
+      - /home/saber/pvlab/model:/models
+      - /home/saber/pvlab/data:/data
+      - /home/saber/pvlab/tinyava:/tinyava:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:7810/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
