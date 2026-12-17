@@ -1,6 +1,10 @@
-Podcast 03 - AI Errors, Privacy & Responsibility
+Podcast 03 v3 - AI Errors, Privacy & Responsibility (3-role format)
 Date: 2026-12-17
-Host (female): prof_8bd6d0af64f6 (female-soft-v1)
-Expert (saber): prof_69504b0cbbab (saber-voice)
-Segments: 17 (9 host + 8 expert) + intro music
-Output: C:\Users\saber\Downloads\podcast-03.mp3 (64kbps, 4:07)
+
+ROLES:
+- Radio DJ (seg 1): tiny-ava engine, voice=Parisa
+- Show Host (segs 2,4,6,8,10,12,14,16,17): prof_8bd6d0af64f6 (female-soft-v1)
+- Expert / Agha Tabatabaei (segs 3,5,7,9,11,13,15): prof_69504b0cbbab (saber-voice)
+
+Segments: 17 (1 radio + 9 host + 7 expert) + 3s intro music
+Output: C:\Users\saber\Downloads\podcast-03.mp3 (64kbps, 3:58)
