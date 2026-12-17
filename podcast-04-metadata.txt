@@ -1,0 +1,11 @@
+Podcast 04 - Future of Jobs, Skills & Staying in Sync (Final Episode)
+Date: 2026-12-17
+
+ROLES:
+- Radio DJ (seg 1): tiny-ava/Parisa
+- Show Host (segs 2,4,6,8,10,12,14): prof_8bd6d0af64f6 (female-soft-v1)
+- Expert / Agha Tabatabaei (segs 3,5,7,9,11,13,15): prof_69504b0cbbab (saber-voice)
+
+Structure: intro music 3s → Radio DJ → 3s transition → 14 more segments (1s gaps)
+Total: 15 segments (1 radio + 7 host + 7 expert) + intro + transition
+Output: C:\Users\saber\Downloads\podcast-04.mp3 (64kbps, 4:01)
