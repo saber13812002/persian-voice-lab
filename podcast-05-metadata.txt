@@ -1,0 +1,12 @@
+Podcast 05 - Brainstorming Ideas (بررسی ایده‌ها)
+Date: 2026-12-19
+
+ROLES:
+- Radio DJ (segs 1,7): tiny-ava/Parisa
+- Show Host (segs 2,4,6): prof_8bd6d0af64f6 (female-soft-v1)
+- Expert / Agha Tabatabaei (segs 3,5): prof_69504b0cbbab (saber-voice) +2.5dB boost
+
+Structure: intro music 3s → Parisa intro → 3s transition → 5 more segments (1s gaps) → Parisa outro
+Total: 7 segments (2 Parisa + 3 female + 2 saber) + intro + transition
+Expert volume: +2.5dB (boosted for presence)
+Output: C:\Users\saber\Downloads\podcast-05.mp3 (64kbps, 2:58)
