@@ -1,0 +1,39 @@
+Podcast 4 (REGEN): آینده شغل‌ها — با پروفایل پیام دهکردی
+==========================================================
+Duration: 3:47 (227.21s)
+Size: 1.73 MB
+Segments: 15
+Date: 2026-12-20
+
+Note: Regenerated version of podcast-04 with payam-dehkordi as host
+(replacing female-soft-v1)
+
+Roles:
+  1 = Parisa (tiny-ava) — Radio intro
+  2, 4, 6, 8, 10, 12, 14 = payam-dehkordi (prof_4f6814d4d027) — Show host
+  3, 5, 7, 9, 11, 13, 15 = saber-voice — Expert (Saber Tabatabaee)
+
+Segment durations:
+  1: 12.57s (Parisa radio intro)
+  2: 21.38s (payam host)
+  3: 13.25s (saber expert)
+  4: 5.83s (payam host)
+  5: 19.90s (saber expert)
+  6: 4.01s (payam host)
+  7: 24.01s (saber expert)
+  8: 10.61s (payam host)
+  9: 21.91s (saber expert)
+  10: 6.49s (payam host)
+  11: 19.24s (saber expert)
+  12: 6.13s (payam host)
+  13: 21.90s (saber expert)
+  14: 9.39s (payam host)
+  15: 10.11s (saber expert)
+
+Pipeline:
+  - TTS: Persian Voice Lab 172.30.0.133:7810
+  - Intro: music 0-3s with fade
+  - Transition: music 3-6s after radio intro
+  - Gaps: 500ms after intro, 1s between segments
+  - Post: silenceremove both edges, 250ms fade-out
+  - Output: MP3 64kbps, 24kHz mono
