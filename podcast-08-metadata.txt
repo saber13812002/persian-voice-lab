@@ -1,0 +1,38 @@
+Podcast 8: ANDISHKADEH — نشست هم‌اندیشی هوش مصنوعی و اندیشکده
+==============================================================
+Duration: 4:16 (256.04s)
+Size: 1.95 MB
+Segments: 9
+Date: 2026-12-20
+
+Roles:
+  1 = Parisa (tiny-ava) — Radio intro
+  2, 4, 6, 8 = female-soft-v1 (speed=0.85, conversational) — Show host
+  3, 5, 7, 9 = saber-voice (+2.5dB boost) — Expert (Saber Tabatabaee)
+
+Segment durations:
+  1: 11.76s (Parisa radio intro)
+  2: 18.69s (female host)
+  3: 34.10s (saber expert)
+  4: 10.80s (female host)
+  5: 44.67s (saber expert)
+  6: 7.65s (female host)
+  7: 48.74s (saber expert)
+  8: 7.36s (female host)
+  9: 57.77s (saber expert)
+
+Pipeline:
+  - TTS: Persian Voice Lab 172.30.0.133:7810
+  - Female host speed: 0.85 (slower, conversational)
+  - Expert volume boost: +2.5dB
+  - Intro: music 0-3s with fade
+  - Transition: music 3-6s after radio intro
+  - Gaps: 500ms after intro, 1s between segments
+  - Post: silenceremove both edges, 250ms fade-out
+  - Output: MP3 64kbps, 24kHz mono
+
+Topic: ساخت ابزارهای بومی و امن برای پژوهش‌های حوزوی
+- اندیشکده هوش مصنوعی (collaboration model)
+- بومی‌سازی و امنیت (RAG, Temperature=0)
+- منابع و جستجو (نوک کوه یخ, multi-source)
+- سرویس‌های کاربردی و آموزش (30→230 سرویس)
