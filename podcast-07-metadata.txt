@@ -1,0 +1,33 @@
+Podcast 7: مهارت‌خانه طلاب — گزارش تحلیلی
+=============================================
+Duration: 3:18 (198.48s)
+Size: 1.51 MB
+Segments: 7
+Date: 2026-12-20
+
+Roles:
+  1 = Parisa (tiny-ava) — Radio intro
+  2, 4, 6 = female-soft-v1 (speed=0.85, conversational) — Show host
+  3, 5, 7 = saber-voice (+2.5dB boost) — Expert (سaber Tabatabaee)
+
+Text fix applied:
+  "میزبان حدود ۱۱۹ هزار کاربر است" → "میزبان حدود ۱۱۹ هزار کاربره" (conversational form)
+
+Segment durations:
+  1: 13.25s (Parisa radio intro)
+  2: 19.98s (female host)
+  3: 42.97s (saber expert)
+  4: 11.20s (female host)
+  5: 38.86s (saber expert)
+  6: 10.68s (female host)
+  7: 49.04s (saber expert)
+
+Pipeline:
+  - TTS: Persian Voice Lab 172.30.0.133:7810
+  - Female host speed: 0.85 (slower, conversational)
+  - Expert volume boost: +2.5dB
+  - Intro: music 0-3s with fade
+  - Transition: music 3-6s after radio intro
+  - Gaps: 500ms after intro, 1s between segments
+  - Post: silenceremove both edges, 250ms fade-out
+  - Output: MP3 64kbps, 24kHz mono
